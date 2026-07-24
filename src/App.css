@@ -1,0 +1,263 @@
+.app-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  position: relative;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: radial-gradient(circle at top right, rgba(14, 24, 56, 0.7) 0%, transparent 50%),
+              radial-gradient(circle at bottom left, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
+              #020617;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Command Center Top Emergency Ticker */
+.command-ticker-bar {
+  display: flex;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.95);
+  border-bottom: 1px solid rgba(239, 68, 68, 0.3);
+  padding: 0.3rem 1.5rem;
+  font-size: 0.75rem;
+  font-family: monospace;
+  gap: 1rem;
+  z-index: 20;
+}
+
+.ticker-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+  padding: 0.15rem 0.6rem;
+  border-radius: 4px;
+  font-weight: 700;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  white-space: nowrap;
+}
+
+.pulse-icon {
+  animation: pulse 1.2s infinite;
+}
+
+.ticker-text-scroll {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+}
+
+.ticker-status-time {
+  color: #60a5fa;
+  font-weight: 600;
+  white-space: nowrap;
+  background: rgba(59, 130, 246, 0.15);
+  padding: 0.15rem 0.6rem;
+  border-radius: 4px;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.85rem 1.75rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  z-index: 10;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.govt-emblem-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: rgba(59, 130, 246, 0.15);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+}
+
+.header-title h1 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  background: linear-gradient(90deg, #60a5fa, #38ef7d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.badge {
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Dynamic Role Selector Dropdown */
+.role-selector-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(0, 242, 254, 0.3);
+  position: relative;
+}
+
+.role-select-input {
+  background: transparent;
+  border: none;
+  color: #00f2fe;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  outline: none;
+  font-family: inherit;
+}
+
+.role-select-input option {
+  background: #070d19;
+  color: #f8fafc;
+}
+
+.dropdown-arrow {
+  color: #00f2fe;
+  pointer-events: none;
+}
+
+.language-selector-group {
+  display: flex;
+  background: rgba(15, 23, 42, 0.8);
+  padding: 0.25rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  gap: 0.25rem;
+}
+
+.lang-toggle {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.lang-toggle:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-main);
+}
+
+.lang-toggle.active {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  box-shadow: 0 2px 10px rgba(59, 130, 246, 0.4);
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-left: 1rem;
+  border-left: 1px solid rgba(255,255,255,0.1);
+}
+
+.user-profile .avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: white;
+  border: 2px solid rgba(59, 130, 246, 0.5);
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.4);
+}
+
+.user-info-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.u-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.u-role {
+  font-size: 0.7rem;
+  color: #60a5fa;
+}
+
+.content-area {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  height: calc(100vh - 110px);
+}
+
+/* Responsive Media Queries for Mobile & Tablet */
+@media (max-width: 768px) {
+  .command-ticker-bar {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.7rem;
+  }
+
+  .top-header {
+    padding: 0.6rem 1rem;
+  }
+
+  .header-title h1 {
+    font-size: 0.95rem;
+  }
+
+  .badge {
+    display: none;
+  }
+
+  .user-info-text {
+    display: none;
+  }
+
+  .content-area {
+    height: calc(100vh - 160px);
+    padding-bottom: 70px; /* Leave space for bottom dock */
+  }
+}

@@ -1,0 +1,109 @@
+.warning-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  padding: 1.5rem;
+  gap: 1.5rem;
+}
+
+.warning-header {
+  padding: 1.25rem 2rem;
+  border-radius: 12px;
+}
+
+.warning-grid {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.warning-card {
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  flex: 1;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 0.75rem;
+}
+
+.card-title h4 {
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.alert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  overflow-y: auto;
+}
+
+.alert-item {
+  padding: 1.25rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(15, 23, 42, 0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.alert-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.zone-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: #60a5fa;
+}
+
+.alert-level {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.alert-level.critical { background: rgba(220, 38, 38, 0.3); color: #f87171; border: 1px solid #ef4444; }
+.alert-level.high { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+.alert-level.medium { background: rgba(245, 158, 11, 0.2); color: #f59e0b; }
+
+.threat-title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.recommendation-box {
+  background: rgba(30, 41, 59, 0.6);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.recommendation-box label {
+  font-weight: 600;
+  color: var(--text-muted);
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.alert-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
